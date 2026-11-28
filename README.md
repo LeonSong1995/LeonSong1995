@@ -15,7 +15,6 @@ I build machine learning and statistical models at the intersection of **AI and 
 
 - **[gsMap](https://github.com/JianYang-Lab/gsMap)**: Genetically informed spatial mapping of cells associated with human complex traits (*Nature*, 2025).
 - **[MeDuSA](https://github.com/JianYang-Lab/MeDuSA)**: Mixed-model deconvolution of cell-state abundances along linear and branching trajectories (*Nat Comput Sci*, 2023; v2.0 in R & Python).
-- **[Slurmer](https://github.com/LeonSong1995/Slurmer)**: Terminal UI for monitoring and managing HPC SLURM jobs.
 
 ### Links
 
