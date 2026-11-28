@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Liyang Song (宋立阳)
 
-### Ph.D. Student in WestLake University.
+### Postdoctoral Fellow at Westlake University.
 
 
 - 🌟 I’m currently learning Rust/Python/...
